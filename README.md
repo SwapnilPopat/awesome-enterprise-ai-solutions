@@ -50,6 +50,7 @@ It is organized around the stack you typically need in real projects:
 ### Observability and evaluation
 
 - **[Langfuse](https://github.com/langfuse/langfuse)** - Open-source LLM engineering and observability platform for tracing, prompts, and evaluation.
+- **[NeoMundi Evidence Gateway](https://github.com/neomundi-io/neomundi-evidence-gateway)** - Apache-2.0 CLI for offline verification of supported AI evidence archives, with a conformance corpus and explicit per-check results.
 - **[Prometheus](https://prometheus.io/)** - Metrics collection and monitoring for infrastructure and AI services.
 
 ### Metadata, quality, and governance
